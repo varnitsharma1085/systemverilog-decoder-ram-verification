@@ -89,7 +89,7 @@ Supported values are the six individual names above and `ram_all_tests`. If omit
 
 ## Simulation results
 
-The original project archive contains VCS report screenshots under `Simulation_output/`. The combined report records:
+The VCS report screenshots supplied with the source archive were used to transcribe the results below. The screenshot image files themselves are **not yet present in this GitHub repository**; add them under `Simulation_output/` to make the evidence directly viewable here. The combined report records:
 
 | Metric | Reported result |
 |---|---:|
